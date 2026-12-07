@@ -1,0 +1,50 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color:#1a1a1a;
+  font-family: "Times New Roman", serif;
+  padding: 30px;
+}
+
+h1 {
+  color:beige;
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+
+.parent {
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  background-color: #6fb1dc;
+  padding: 4px;
+}
+
+
+.item {
+  display: flex;
+  flex-direction: row-reverse;
+  height: 250px;
+  background-color: #6fb1dc;
+}
+
+.item img {
+  width: 50%;
+  height: 100%;
+  display: block;
+}
+
+.item p {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+}
+

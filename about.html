@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <img src="doctor.jpg.webp" alt="">
+<form>
+    <h1>Doctor Appointment Form</h1>
+    <hr>
+    <br>
+
+    <div class="parent">
+      <label for="date">Appointment Date</label>
+      <input type="date" id="date">
+    </div>
+
+    <div class="parent">
+      <label for="time">Appointment Time</label>
+      <input type="time" id="time">
+    </div>
+
+    <div class="parent">
+      <label>Name</label>
+      <div class="two">
+        <input type="text" placeholder="First">
+        <input type="text" placeholder="Last">
+      </div>
+    </div>
+
+    <div class="parent">
+      <label>Gender</label>
+      <div class="radios">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female" checked> Female</label>
+      </div>
+    </div>
+
+    <div class="parent">
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" placeholder="tel">
+    </div>
+
+    <div class="parent">
+      <label>Address</label>
+      <div class="two">
+        <input type="text" placeholder="city">
+        <input type="text" placeholder="state">
+      </div>
+    </div>
+
+    <div class="parent">
+      <label for="query">Your Query</label>
+      <textarea id="query" rows="4"></textarea>
+    </div>
+
+    <div class="parent">
+      <label>Appointment Type</label>
+      <div class="checks">
+        <p>Select which appointment type(s) you require</p>
+        <label><input type="checkbox" checked> Cervix checkup</label>
+        <label><input type="checkbox" checked> Heart checkup</label>
+        <label><input type="checkbox"> Eye check-up</label>
+        <label><input type="checkbox"> Hearing Test</label>
+      </div>
+    </div>
+
+    <button type="submit">Send</button>
+    
+
+</form>
+</body>
+</html>
